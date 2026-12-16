@@ -2,44 +2,50 @@
   {
     "flag": "🌍",
     "name": "All Configs",
-    "count": 48,
+    "count": 58,
     "url": "https://raw.githubusercontent.com/Mokafela/Config-Finder/master/split/sub-ALL.txt"
-  },
-  {
-    "flag": "🇰🇿",
-    "name": "KZ",
-    "count": 8,
-    "url": "https://raw.githubusercontent.com/Mokafela/Config-Finder/master/split/sub-KZ.txt"
-  },
-  {
-    "flag": "🇺🇸",
-    "name": "US",
-    "count": 7,
-    "url": "https://raw.githubusercontent.com/Mokafela/Config-Finder/master/split/sub-US.txt"
-  },
-  {
-    "flag": "🇫🇷",
-    "name": "FR",
-    "count": 6,
-    "url": "https://raw.githubusercontent.com/Mokafela/Config-Finder/master/split/sub-FR.txt"
-  },
-  {
-    "flag": "🇬🇧",
-    "name": "GB",
-    "count": 3,
-    "url": "https://raw.githubusercontent.com/Mokafela/Config-Finder/master/split/sub-GB.txt"
-  },
-  {
-    "flag": "🇳🇱",
-    "name": "NL",
-    "count": 3,
-    "url": "https://raw.githubusercontent.com/Mokafela/Config-Finder/master/split/sub-NL.txt"
   },
   {
     "flag": "🇩🇪",
     "name": "DE",
-    "count": 3,
+    "count": 11,
     "url": "https://raw.githubusercontent.com/Mokafela/Config-Finder/master/split/sub-DE.txt"
+  },
+  {
+    "flag": "🇺🇸",
+    "name": "US",
+    "count": 9,
+    "url": "https://raw.githubusercontent.com/Mokafela/Config-Finder/master/split/sub-US.txt"
+  },
+  {
+    "flag": "🇳🇱",
+    "name": "NL",
+    "count": 6,
+    "url": "https://raw.githubusercontent.com/Mokafela/Config-Finder/master/split/sub-NL.txt"
+  },
+  {
+    "flag": "🇫🇷",
+    "name": "FR",
+    "count": 5,
+    "url": "https://raw.githubusercontent.com/Mokafela/Config-Finder/master/split/sub-FR.txt"
+  },
+  {
+    "flag": "🇯🇵",
+    "name": "JP",
+    "count": 5,
+    "url": "https://raw.githubusercontent.com/Mokafela/Config-Finder/master/split/sub-JP.txt"
+  },
+  {
+    "flag": "🇬🇧",
+    "name": "GB",
+    "count": 4,
+    "url": "https://raw.githubusercontent.com/Mokafela/Config-Finder/master/split/sub-GB.txt"
+  },
+  {
+    "flag": "🇸🇪",
+    "name": "SE",
+    "count": 3,
+    "url": "https://raw.githubusercontent.com/Mokafela/Config-Finder/master/split/sub-SE.txt"
   },
   {
     "flag": "🇨🇦",
@@ -48,16 +54,10 @@
     "url": "https://raw.githubusercontent.com/Mokafela/Config-Finder/master/split/sub-CA.txt"
   },
   {
-    "flag": "🇷🇺",
-    "name": "RU",
+    "flag": "🇸🇬",
+    "name": "SG",
     "count": 2,
-    "url": "https://raw.githubusercontent.com/Mokafela/Config-Finder/master/split/sub-RU.txt"
-  },
-  {
-    "flag": "🇸🇪",
-    "name": "SE",
-    "count": 2,
-    "url": "https://raw.githubusercontent.com/Mokafela/Config-Finder/master/split/sub-SE.txt"
+    "url": "https://raw.githubusercontent.com/Mokafela/Config-Finder/master/split/sub-SG.txt"
   },
   {
     "flag": "🇧🇷",
@@ -66,22 +66,16 @@
     "url": "https://raw.githubusercontent.com/Mokafela/Config-Finder/master/split/sub-BR.txt"
   },
   {
-    "flag": "🇯🇵",
-    "name": "JP",
+    "flag": "🇫🇮",
+    "name": "FI",
     "count": 2,
-    "url": "https://raw.githubusercontent.com/Mokafela/Config-Finder/master/split/sub-JP.txt"
+    "url": "https://raw.githubusercontent.com/Mokafela/Config-Finder/master/split/sub-FI.txt"
   },
   {
-    "flag": "🇸🇬",
-    "name": "SG",
+    "flag": "🇰🇷",
+    "name": "KR",
     "count": 2,
-    "url": "https://raw.githubusercontent.com/Mokafela/Config-Finder/master/split/sub-SG.txt"
-  },
-  {
-    "flag": "🇵🇱",
-    "name": "PL",
-    "count": 1,
-    "url": "https://raw.githubusercontent.com/Mokafela/Config-Finder/master/split/sub-PL.txt"
+    "url": "https://raw.githubusercontent.com/Mokafela/Config-Finder/master/split/sub-KR.txt"
   },
   {
     "flag": "🇲🇾",
@@ -90,27 +84,27 @@
     "url": "https://raw.githubusercontent.com/Mokafela/Config-Finder/master/split/sub-MY.txt"
   },
   {
-    "flag": "🇰🇷",
-    "name": "KR",
-    "count": 1,
-    "url": "https://raw.githubusercontent.com/Mokafela/Config-Finder/master/split/sub-KR.txt"
-  },
-  {
-    "flag": "🇫🇮",
-    "name": "FI",
-    "count": 1,
-    "url": "https://raw.githubusercontent.com/Mokafela/Config-Finder/master/split/sub-FI.txt"
-  },
-  {
     "flag": "🇦🇱",
     "name": "AL",
     "count": 1,
     "url": "https://raw.githubusercontent.com/Mokafela/Config-Finder/master/split/sub-AL.txt"
   },
   {
-    "flag": "🌐",
-    "name": "Unknown",
+    "flag": "🇵🇱",
+    "name": "PL",
     "count": 1,
-    "url": "https://raw.githubusercontent.com/Mokafela/Config-Finder/master/split/sub-XX.txt"
+    "url": "https://raw.githubusercontent.com/Mokafela/Config-Finder/master/split/sub-PL.txt"
+  },
+  {
+    "flag": "🇨🇭",
+    "name": "CH",
+    "count": 1,
+    "url": "https://raw.githubusercontent.com/Mokafela/Config-Finder/master/split/sub-CH.txt"
+  },
+  {
+    "flag": "🇨🇳",
+    "name": "CN",
+    "count": 1,
+    "url": "https://raw.githubusercontent.com/Mokafela/Config-Finder/master/split/sub-CN.txt"
   }
 ]
