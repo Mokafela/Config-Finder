@@ -41,16 +41,16 @@
 | <img src="https://flagcdn.com/20x15/se.png" alt="SE"> | SE | **3** | `https://raw.githubusercontent.com/Mokafela/Config-Finder/master/split/sub-SE.txt` |
 | <img src="https://flagcdn.com/20x15/tm.png" alt="TM"> | TM | **2** | `https://raw.githubusercontent.com/Mokafela/Config-Finder/master/split/sub-TM.txt` |
 | <img src="https://flagcdn.com/20x15/kr.png" alt="KR"> | KR | **2** | `https://raw.githubusercontent.com/Mokafela/Config-Finder/master/split/sub-KR.txt` |
-| <img src="https://flagcdn.com/20x15/sg.png" alt="SG"> | SG | **2** | `https://raw.githubusercontent.com/Mokafela/Config-Finder/master/split/sub-SG.txt` |
 | <img src="https://flagcdn.com/20x15/be.png" alt="BE"> | BE | **2** | `https://raw.githubusercontent.com/Mokafela/Config-Finder/master/split/sub-BE.txt` |
+| <img src="https://flagcdn.com/20x15/sg.png" alt="SG"> | SG | **2** | `https://raw.githubusercontent.com/Mokafela/Config-Finder/master/split/sub-SG.txt` |
 | <img src="https://flagcdn.com/20x15/sk.png" alt="SK"> | SK | **2** | `https://raw.githubusercontent.com/Mokafela/Config-Finder/master/split/sub-SK.txt` |
 | <img src="https://flagcdn.com/20x15/br.png" alt="BR"> | BR | **2** | `https://raw.githubusercontent.com/Mokafela/Config-Finder/master/split/sub-BR.txt` |
 | <img src="https://flagcdn.com/20x15/md.png" alt="MD"> | MD | **1** | `https://raw.githubusercontent.com/Mokafela/Config-Finder/master/split/sub-MD.txt` |
 | <img src="https://flagcdn.com/20x15/pl.png" alt="PL"> | PL | **1** | `https://raw.githubusercontent.com/Mokafela/Config-Finder/master/split/sub-PL.txt` |
 | <img src="https://flagcdn.com/20x15/no.png" alt="NO"> | NO | **1** | `https://raw.githubusercontent.com/Mokafela/Config-Finder/master/split/sub-NO.txt` |
-| <img src="https://flagcdn.com/20x15/fi.png" alt="FI"> | FI | **1** | `https://raw.githubusercontent.com/Mokafela/Config-Finder/master/split/sub-FI.txt` |
 | <img src="https://flagcdn.com/20x15/ro.png" alt="RO"> | RO | **1** | `https://raw.githubusercontent.com/Mokafela/Config-Finder/master/split/sub-RO.txt` |
 | <img src="https://flagcdn.com/20x15/tr.png" alt="TR"> | TR | **1** | `https://raw.githubusercontent.com/Mokafela/Config-Finder/master/split/sub-TR.txt` |
+| <img src="https://flagcdn.com/20x15/fi.png" alt="FI"> | FI | **1** | `https://raw.githubusercontent.com/Mokafela/Config-Finder/master/split/sub-FI.txt` |
 | <img src="https://flagcdn.com/20x15/ru.png" alt="RU"> | RU | **1** | `https://raw.githubusercontent.com/Mokafela/Config-Finder/master/split/sub-RU.txt` |
 <!-- SUBS_END_FA -->
 
