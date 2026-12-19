@@ -19,41 +19,39 @@
 ## 🔗 لینک‌های اشتراک
 
 <!-- SUBS_START_FA -->
-> **68 configs** across **23 countries** — updated every 15 minutes.
+> **67 configs** across **21 countries** — updated every 15 minutes.
 
 ### � All Configs
 
 | | | Link |
 | :---: | :---: | :--- |
-| 🌍 | **68** | `https://raw.githubusercontent.com/Mokafela/Config-Finder/master/split/sub-ALL.txt` |
+| 🌍 | **67** | `https://raw.githubusercontent.com/Mokafela/Config-Finder/master/split/sub-ALL.txt` |
 
 ### 🗺️ By Country
 
 | 🏳️ | Country | Configs | Link |
 | :---: | :--- | :---: | :--- |
-| <img src="https://flagcdn.com/20x15/us.png" alt="US"> | US | **12** | `https://raw.githubusercontent.com/Mokafela/Config-Finder/master/split/sub-US.txt` |
+| <img src="https://flagcdn.com/20x15/us.png" alt="US"> | US | **13** | `https://raw.githubusercontent.com/Mokafela/Config-Finder/master/split/sub-US.txt` |
 | <img src="https://flagcdn.com/20x15/de.png" alt="DE"> | DE | **9** | `https://raw.githubusercontent.com/Mokafela/Config-Finder/master/split/sub-DE.txt` |
-| <img src="https://flagcdn.com/20x15/nl.png" alt="NL"> | NL | **8** | `https://raw.githubusercontent.com/Mokafela/Config-Finder/master/split/sub-NL.txt` |
+| <img src="https://flagcdn.com/20x15/nl.png" alt="NL"> | NL | **6** | `https://raw.githubusercontent.com/Mokafela/Config-Finder/master/split/sub-NL.txt` |
 | <img src="https://flagcdn.com/20x15/ca.png" alt="CA"> | CA | **5** | `https://raw.githubusercontent.com/Mokafela/Config-Finder/master/split/sub-CA.txt` |
+| <img src="https://flagcdn.com/20x15/jp.png" alt="JP"> | JP | **4** | `https://raw.githubusercontent.com/Mokafela/Config-Finder/master/split/sub-JP.txt` |
 | <img src="https://flagcdn.com/20x15/fr.png" alt="FR"> | FR | **4** | `https://raw.githubusercontent.com/Mokafela/Config-Finder/master/split/sub-FR.txt` |
 | <img src="https://flagcdn.com/20x15/gb.png" alt="GB"> | GB | **3** | `https://raw.githubusercontent.com/Mokafela/Config-Finder/master/split/sub-GB.txt` |
 | <img src="https://flagcdn.com/20x15/be.png" alt="BE"> | BE | **3** | `https://raw.githubusercontent.com/Mokafela/Config-Finder/master/split/sub-BE.txt` |
 | <img src="https://flagcdn.com/20x15/se.png" alt="SE"> | SE | **3** | `https://raw.githubusercontent.com/Mokafela/Config-Finder/master/split/sub-SE.txt` |
 | <img src="https://flagcdn.com/20x15/pl.png" alt="PL"> | PL | **3** | `https://raw.githubusercontent.com/Mokafela/Config-Finder/master/split/sub-PL.txt` |
-| <img src="https://flagcdn.com/20x15/jp.png" alt="JP"> | JP | **2** | `https://raw.githubusercontent.com/Mokafela/Config-Finder/master/split/sub-JP.txt` |
 | <img src="https://flagcdn.com/20x15/kr.png" alt="KR"> | KR | **2** | `https://raw.githubusercontent.com/Mokafela/Config-Finder/master/split/sub-KR.txt` |
 | <img src="https://flagcdn.com/20x15/tm.png" alt="TM"> | TM | **2** | `https://raw.githubusercontent.com/Mokafela/Config-Finder/master/split/sub-TM.txt` |
 | <img src="https://flagcdn.com/20x15/sk.png" alt="SK"> | SK | **2** | `https://raw.githubusercontent.com/Mokafela/Config-Finder/master/split/sub-SK.txt` |
 | <img src="https://flagcdn.com/20x15/sg.png" alt="SG"> | SG | **1** | `https://raw.githubusercontent.com/Mokafela/Config-Finder/master/split/sub-SG.txt` |
 | <img src="https://flagcdn.com/20x15/md.png" alt="MD"> | MD | **1** | `https://raw.githubusercontent.com/Mokafela/Config-Finder/master/split/sub-MD.txt` |
+| <img src="https://flagcdn.com/20x15/hk.png" alt="HK"> | HK | **1** | `https://raw.githubusercontent.com/Mokafela/Config-Finder/master/split/sub-HK.txt` |
 | <img src="https://flagcdn.com/20x15/no.png" alt="NO"> | NO | **1** | `https://raw.githubusercontent.com/Mokafela/Config-Finder/master/split/sub-NO.txt` |
+| <img src="https://flagcdn.com/20x15/al.png" alt="AL"> | AL | **1** | `https://raw.githubusercontent.com/Mokafela/Config-Finder/master/split/sub-AL.txt` |
 | <img src="https://flagcdn.com/20x15/ro.png" alt="RO"> | RO | **1** | `https://raw.githubusercontent.com/Mokafela/Config-Finder/master/split/sub-RO.txt` |
 | <img src="https://flagcdn.com/20x15/tr.png" alt="TR"> | TR | **1** | `https://raw.githubusercontent.com/Mokafela/Config-Finder/master/split/sub-TR.txt` |
 | <img src="https://flagcdn.com/20x15/br.png" alt="BR"> | BR | **1** | `https://raw.githubusercontent.com/Mokafela/Config-Finder/master/split/sub-BR.txt` |
-| <img src="https://flagcdn.com/20x15/hk.png" alt="HK"> | HK | **1** | `https://raw.githubusercontent.com/Mokafela/Config-Finder/master/split/sub-HK.txt` |
-| <img src="https://flagcdn.com/20x15/pt.png" alt="PT"> | PT | **1** | `https://raw.githubusercontent.com/Mokafela/Config-Finder/master/split/sub-PT.txt` |
-| <img src="https://flagcdn.com/20x15/fi.png" alt="FI"> | FI | **1** | `https://raw.githubusercontent.com/Mokafela/Config-Finder/master/split/sub-FI.txt` |
-| 🌐 | Unknown | **1** | `https://raw.githubusercontent.com/Mokafela/Config-Finder/master/split/sub-XX.txt` |
 <!-- SUBS_END_FA -->
 
 ---
